@@ -1,0 +1,399 @@
+{
+  "appgroup_id": "6914a805b7293995c67ab4d6",
+  "appgroup_name": "Fitness & Ern\u00e4hrungs-Tracker",
+  "apps": {
+    "uebungen": {
+      "app_id": "6914a7e259d98c952771c809",
+      "name": "\u00dcbungen",
+      "controls": {
+        "name": {
+          "identifier": "name",
+          "label": "\u00dcbungsname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "muskelgruppe": {
+          "identifier": "muskelgruppe",
+          "label": "Muskelgruppe",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "brust": "Brust",
+            "ruecken": "R\u00fccken",
+            "beine": "Beine",
+            "schultern": "Schultern",
+            "bizeps": "Bizeps",
+            "trizeps": "Trizeps",
+            "bauch": "Bauch",
+            "ganzkoerper": "Ganzk\u00f6rper"
+          }
+        },
+        "equipment": {
+          "identifier": "equipment",
+          "label": "Equipment",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "langhantel": "Langhantel",
+            "kurzhantel": "Kurzhantel",
+            "maschine": "Maschine",
+            "kabelzug": "Kabelzug",
+            "bodyweight": "Bodyweight",
+            "kettlebell": "Kettlebell",
+            "resistance_band": "Resistance Band",
+            "sonstiges": "Sonstiges"
+          }
+        },
+        "schwierigkeitsgrad": {
+          "identifier": "schwierigkeitsgrad",
+          "label": "Schwierigkeitsgrad",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "anfaenger": "Anf\u00e4nger",
+            "fortgeschritten": "Fortgeschritten",
+            "experte": "Experte"
+          }
+        }
+      }
+    },
+    "workouts": {
+      "app_id": "6914a7e7b773d677cf3838c1",
+      "name": "Workouts",
+      "controls": {
+        "datum": {
+          "identifier": "datum",
+          "label": "Datum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        },
+        "typ": {
+          "identifier": "typ",
+          "label": "Trainingstyp",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "push": "Push",
+            "pull": "Pull",
+            "beine": "Beine",
+            "ganzkoerper": "Ganzk\u00f6rper",
+            "oberkoerper": "Oberk\u00f6rper",
+            "unterkoerper": "Unterk\u00f6rper",
+            "cardio": "Cardio",
+            "sonstiges": "Sonstiges"
+          }
+        },
+        "dauer_minuten": {
+          "identifier": "dauer_minuten",
+          "label": "Dauer (Minuten)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "stimmung": {
+          "identifier": "stimmung",
+          "label": "Stimmung",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "schlecht": "Schlecht",
+            "okay": "Okay",
+            "gut": "Gut",
+            "brutal": "Brutal"
+          }
+        },
+        "rest_day": {
+          "identifier": "rest_day",
+          "label": "Ruhetag",
+          "type": "bool",
+          "subtype": null,
+          "fulltype": "bool"
+        }
+      }
+    },
+    "ziele": {
+      "app_id": "6914a7ead630b6a1488ff831",
+      "name": "Ziele",
+      "controls": {
+        "taeglich_kalorien": {
+          "identifier": "taeglich_kalorien",
+          "label": "T\u00e4gliche Kalorien (kcal)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "taeglich_protein": {
+          "identifier": "taeglich_protein",
+          "label": "T\u00e4gliches Protein (g)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "trainingstage_pro_woche": {
+          "identifier": "trainingstage_pro_woche",
+          "label": "Trainingstage pro Woche",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "schlaf_ziel_stunden": {
+          "identifier": "schlaf_ziel_stunden",
+          "label": "Schlafziel (Stunden)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "status": {
+          "identifier": "status",
+          "label": "Status",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "aktiv": "Aktiv",
+            "erreicht": "Erreicht",
+            "verworfen": "Verworfen"
+          }
+        },
+        "notizen": {
+          "identifier": "notizen",
+          "label": "Notizen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "ernaehrung": {
+      "app_id": "6914a7e8078cdd936a7fe8bf",
+      "name": "Ern\u00e4hrung",
+      "controls": {
+        "datum": {
+          "identifier": "datum",
+          "label": "Datum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        },
+        "mahlzeit_typ": {
+          "identifier": "mahlzeit_typ",
+          "label": "Mahlzeitentyp",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "fruehstueck": "Fr\u00fchst\u00fcck",
+            "snack": "Snack",
+            "mittagessen": "Mittagessen",
+            "abendessen": "Abendessen",
+            "pre_workout": "Pre-Workout",
+            "post_workout": "Post-Workout",
+            "sonstiges": "Sonstiges"
+          }
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "kalorien": {
+          "identifier": "kalorien",
+          "label": "Kalorien (kcal)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "protein": {
+          "identifier": "protein",
+          "label": "Protein (g)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "carbs": {
+          "identifier": "carbs",
+          "label": "Kohlenhydrate (g)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "fett": {
+          "identifier": "fett",
+          "label": "Fett (g)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        }
+      }
+    },
+    "koerperdaten": {
+      "app_id": "6914a7e9764e7bbbd63bbd93",
+      "name": "K\u00f6rperdaten",
+      "controls": {
+        "datum": {
+          "identifier": "datum",
+          "label": "Datum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        },
+        "gewicht_kg": {
+          "identifier": "gewicht_kg",
+          "label": "Gewicht (kg)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "kfa_geschaetzt": {
+          "identifier": "kfa_geschaetzt",
+          "label": "K\u00f6rperfettanteil gesch\u00e4tzt (%)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "brustumfang": {
+          "identifier": "brustumfang",
+          "label": "Brustumfang (cm)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "taillenumfang": {
+          "identifier": "taillenumfang",
+          "label": "Taillenumfang (cm)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "hueftumfang": {
+          "identifier": "hueftumfang",
+          "label": "H\u00fcftumfang (cm)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "armumfang": {
+          "identifier": "armumfang",
+          "label": "Armumfang (cm)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "beinumfang": {
+          "identifier": "beinumfang",
+          "label": "Beinumfang (cm)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "notizen": {
+          "identifier": "notizen",
+          "label": "Notizen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "workout_logs": {
+      "app_id": "6914a7e8154ee0268140a731",
+      "name": "Workout-Logs",
+      "controls": {
+        "workout": {
+          "identifier": "workout",
+          "label": "Workout",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6914a7e7b773d677cf3838c1"
+        },
+        "uebung": {
+          "identifier": "uebung",
+          "label": "\u00dcbung",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6914a7e259d98c952771c809"
+        },
+        "satz_nummer": {
+          "identifier": "satz_nummer",
+          "label": "Satznummer",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "gewicht": {
+          "identifier": "gewicht",
+          "label": "Gewicht (kg)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "wiederholungen": {
+          "identifier": "wiederholungen",
+          "label": "Wiederholungen",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "rpe": {
+          "identifier": "rpe",
+          "label": "RPE / Gef\u00fchl",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "rpe_1": "1 - Sehr leicht",
+            "rpe_2": "2",
+            "rpe_3": "3",
+            "rpe_4": "4",
+            "rpe_5": "5 - Mittel",
+            "rpe_6": "6",
+            "rpe_7": "7",
+            "rpe_8": "8",
+            "rpe_9": "9",
+            "rpe_10": "10 - Maximal"
+          }
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "\u00dcbungen",
+      "Workouts",
+      "Ziele",
+      "Ern\u00e4hrung",
+      "K\u00f6rperdaten",
+      "Workout-Logs"
+    ]
+  }
+}
